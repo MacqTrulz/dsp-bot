@@ -1,15 +1,24 @@
 {
   "archon": "6b037e7e26fb9a9750b1c4d8",
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-11-27T14:00:00.000Z",
-  "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-11-27T14:00:00.000Z",
+  "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1795967070,
+      "msg": "1576615081544781935"
+    }
+  ],
+  "fis_seen": [
+    "6b0c301eb4ddca98b9f94465",
+    "6b0c301eb4ddca98b9f94466",
+    "6b0c301eb4ddca98b9f94467",
+    "6b0c31879657cd35f1d9255b"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b093883f018ebee512ad82d",
     "6b0a6a5ef1d2471cf9a81388",
-    "6b0b17cfe8973b28da117c78",
     "6b0b54bede7c3dad1783bb87",
     "6b0b55ea15c3043db297793d",
     "6b0b55ea15c3043db297793e",
