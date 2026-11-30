@@ -1,5 +1,5 @@
 {
-  "archon": "6b037e7e26fb9a9750b1c4d8",
+  "archon": "6b0cb8fe4dece2c53492ee67",
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-11-27T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "ev_seen": [],
@@ -14,7 +14,6 @@
     }
   ],
   "fis_seen": [
-    "6b0caa3aac0d410c2ce8ee8a",
     "6b0caa3aac0d410c2ce8ee8b",
     "6b0caeead3b9c3ea0eeaaf7e",
     "6b0caeead3b9c3ea0eeaaf7f",
@@ -48,14 +47,6 @@
     "6b09dae3f37141048208007d"
   ],
   "nw_seen": [
-    "1795996800000seasondailybuilderstouch",
-    "1795996800000seasonweeklybeastslayer",
-    "1795996800000seasonweeklycompleteclemmission",
-    "1795996800000seasonweeklyhardfriendssurvival",
-    "1795996800000seasonweeklyhardrailjackmissions",
-    "1795996800000seasonweeklypermanentcompletemissions16",
-    "1795996800000seasonweeklypermanentkillenemies16",
-    "1795996800000seasonweeklypermanentkilleximus16",
     "1796083200000seasondailykillenemieswhileonkdrive",
     "1796169600000seasondailytoppingoffthetank",
     "1796256000000seasondailysuspendfiveenemies",
