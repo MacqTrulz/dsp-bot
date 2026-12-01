@@ -3,13 +3,21 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-11-27T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1796087367,
+      "msg": "1577113365392920658"
+    }
+  ],
+  "fis_seen": [
+    "6b0e05563e35109ad525887c",
+    "6b0e05563e35109ad525887d",
+    "6b0e05563e35109ad525887e"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b0bcb1a64d2960a8fce2377",
     "6b0caaef30fe7124d9e15856",
-    "6b0cfcf669a7faeb591b884a",
     "6b0d1c9a93a07ec9b1264e89",
     "6b0d25fab51ddb46d98b52e6",
     "6b0d792fbb2673efc5aeb0ac",
@@ -26,7 +34,6 @@
     "6ab3ed35a613c3ab7c0890d6",
     "6ae0f647864e132d5108ebdc",
     "6afca96c1c47e22ca901130a",
-    "6b086618fd9ef22e110171f6",
     "6b088459b03042c850020d4c",
     "6b09d54a2b043b4bf7096802",
     "6b09d72d50757daca70ae0a9",
@@ -37,9 +44,9 @@
     "6b0df095698f2092070cd393"
   ],
   "nw_seen": [
-    "1796083200000seasondailykillenemieswhileonkdrive",
     "1796169600000seasondailytoppingoffthetank",
     "1796256000000seasondailysuspendfiveenemies",
+    "1796342400000seasondailykillenemieswithabilities",
     "1796601600000seasonweeklycompletecapture",
     "1796601600000seasonweeklyhardantiquarian",
     "1796601600000seasonweeklyhardelementarymydear",
