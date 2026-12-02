@@ -7,10 +7,15 @@
     {
       "exp": 1796170280,
       "msg": "1577454399888818277"
+    },
+    {
+      "exp": 1796173192,
+      "msg": "1577475756039344129"
     }
   ],
   "fis_seen": [
-    "6b0f4bd315a94a64f35330d3"
+    "6b0f4bd315a94a64f35330d3",
+    "6b0f5c76a645e4d1f5fbe8e9"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -43,9 +48,9 @@
     "6b0f3b5c94064a944d03f475"
   ],
   "nw_seen": [
-    "1796169600000seasondailytoppingoffthetank",
     "1796256000000seasondailysuspendfiveenemies",
     "1796342400000seasondailykillenemieswithabilities",
+    "1796428800000seasondailykillenemieswithprimary",
     "1796601600000seasonweeklycompletecapture",
     "1796601600000seasonweeklyhardantiquarian",
     "1796601600000seasonweeklyhardelementarymydear",
