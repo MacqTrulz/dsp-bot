@@ -5,21 +5,15 @@
   "ev_seen": [],
   "fis_alerts": [
     {
-      "exp": 1796299302,
-      "msg": "1577991686741819514"
-    },
-    {
       "exp": 1796300756,
       "msg": "1577997967099429005"
     }
   ],
   "fis_seen": [
-    "6b1140af44bf2bafd65a99f1",
     "6b11455e33f8ff8145e453c9"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
-    "6b0f30a206cec8fee71b3ed7",
     "6b0f3a029dcfb66ab2edeb33",
     "6b0f7ba25ffea0404c46d79c",
     "6b10b102f7b1196e20c4f8ee",
