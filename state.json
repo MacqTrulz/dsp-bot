@@ -3,15 +3,22 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-11-27T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1796261553,
+      "msg": "1577838156248514776"
+    }
+  ],
+  "fis_seen": [
+    "6b10ac5387c4374f200b153b",
+    "6b10ac5387c4374f200b153c"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b0db8760e6ef93a09aeba8b",
     "6b0f30a206cec8fee71b3ed7",
     "6b0f3a029dcfb66ab2edeb33",
     "6b0f7ba25ffea0404c46d79c",
-    "6b0fb9becc76584c72d3341e",
     "6b0fced775bbb8db4243c284",
     "6b0fec2376300adfb5d897ce",
     "6b1013fa2dbc71e8b174f1f0"
@@ -35,9 +42,9 @@
     "6b0f3b5c94064a944d03f475"
   ],
   "nw_seen": [
-    "1796256000000seasondailysuspendfiveenemies",
     "1796342400000seasondailykillenemieswithabilities",
     "1796428800000seasondailykillenemieswithprimary",
+    "1796515200000seasondailydeployglyph",
     "1796601600000seasonweeklycompletecapture",
     "1796601600000seasonweeklyhardantiquarian",
     "1796601600000seasonweeklyhardelementarymydear",
