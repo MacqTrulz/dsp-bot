@@ -17,7 +17,6 @@
   ],
   "fis_seen": [
     "6b13439b19d9aca911303d16",
-    "6b13439b19d9aca911303d17",
     "6b13439b19d9aca911303d18",
     "6b134e266055c0316e3b4972"
   ],
@@ -58,7 +57,8 @@
     "1796601600000seasonweeklypermanentcompletemissions17",
     "1796601600000seasonweeklypermanentkillenemies17",
     "1796601600000seasonweeklypermanentkilleximus17",
-    "1796601600000seasonweeklyshotgunoffense"
+    "1796601600000seasonweeklyshotgunoffense",
+    "1796688000000seasondailykillenemieswithelectricity"
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
