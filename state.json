@@ -2,15 +2,17 @@
   "archon": "6b0cb8fe4dece2c53492ee67",
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-11-27T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
-  "ev_seen": [],
+  "ev_seen": [
+    "5c7cb0d00000000000000000"
+  ],
   "fis_alerts": [
     {
-      "exp": 1796397815,
-      "msg": "1578403191815540769"
+      "exp": 1796408410,
+      "msg": "1578464848822538251"
     }
   ],
   "fis_seen": [
-    "6b12bfe24cfa2270e05a3500"
+    "6b12f3aecd5321bb75c8b602"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -37,7 +39,8 @@
     "6b0deab42ad35f976403de75",
     "6b0df095698f2092070cd393",
     "6b0f1c97b4a469fce7086ffc",
-    "6b0f3b5c94064a944d03f475"
+    "6b0f3b5c94064a944d03f475",
+    "6b12ecf14cfb20a8b10dd537"
   ],
   "nw_seen": [
     "1796428800000seasondailykillenemieswithprimary",
@@ -53,5 +56,5 @@
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
-  "sortie": "6b119c8e60a9a0b942b60eee"
+  "sortie": "6b12ee0fdbf64ac8a928bc5f"
 }
