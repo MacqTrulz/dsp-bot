@@ -1,5 +1,5 @@
 {
-  "archon": "6b0cb8fe4dece2c53492ee67",
+  "archon": "6b15f37e18ecd923fdf1e97f",
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-11-27T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "ev_seen": [
@@ -23,7 +23,8 @@
     "6b156de7071506ac212b3f80",
     "6b15799f35515512b4c8dcb7",
     "6b1587aeb729a29faf3b5fef",
-    "6b15d9b799aac36665dd783a"
+    "6b15d9b799aac36665dd783a",
+    "6b15de661239c68cfe16c687"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -45,14 +46,6 @@
     "6b12fff1616f37f6ba10449b"
   ],
   "nw_seen": [
-    "1796601600000seasondailykillenemieswithradiation",
-    "1796601600000seasonweeklycompletecapture",
-    "1796601600000seasonweeklyhardantiquarian",
-    "1796601600000seasonweeklyhardelementarymydear",
-    "1796601600000seasonweeklypermanentcompletemissions17",
-    "1796601600000seasonweeklypermanentkillenemies17",
-    "1796601600000seasonweeklypermanentkilleximus17",
-    "1796601600000seasonweeklyshotgunoffense",
     "1796688000000seasondailykillenemieswithelectricity",
     "1796774400000seasondailydeployairsupport",
     "1796860800000seasondailybulletjump",
