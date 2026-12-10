@@ -14,11 +14,17 @@
     {
       "exp": 1796864764,
       "msg": "1580364787190337557"
+    },
+    {
+      "exp": 1796866619,
+      "msg": "1580374862676103292"
     }
   ],
   "fis_seen": [
     "6b19d80ea692bbb74731ad0d",
-    "6b19e0f69ad4ff54620ad9d8"
+    "6b19e0f69ad4ff54620ad9d8",
+    "6b19e876ee886d085d6ae9e7",
+    "6b19e876ee886d085d6ae9e8"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -59,9 +65,9 @@
     "6b19d2db80d640a1ec0e8f55"
   ],
   "nw_seen": [
-    "1796860800000seasondailybulletjump",
     "1796947200000seasondailykillenemieswithblast",
     "1797033600000seasondailykillenemieswithpoison",
+    "1797120000000seasondailyplayemote",
     "1797206400000seasonweeklyhardcompletenightmaremissions",
     "1797206400000seasonweeklyhardhighground",
     "1797206400000seasonweeklypermanentcompletemissions18",
