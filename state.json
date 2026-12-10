@@ -10,16 +10,11 @@
     {
       "exp": 1796943092,
       "msg": "1580693245262958737"
-    },
-    {
-      "exp": 1796941433,
-      "msg": "1580694497778733337"
     }
   ],
   "fis_seen": [
     "6b1b1476d152e239aa5a944c",
-    "6b1b1476d152e239aa5a944d",
-    "6b1b15dee551a36a71f8776d"
+    "6b1b1476d152e239aa5a944d"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -60,7 +55,7 @@
     "6b19976ce3525c274d0f30d9",
     "6b19a0b005454dc8ed072db6",
     "6b19c91e9bfc0d44150c0fd8",
-    "6b19d2db80d640a1ec0e8f55"
+    "6b1b256bc58feeed5a0e52cf"
   ],
   "nw_seen": [
     "1796947200000seasondailykillenemieswithblast",
