@@ -18,13 +18,18 @@
     {
       "exp": 1796980328,
       "msg": "1580859310777569331"
+    },
+    {
+      "exp": 1796985242,
+      "msg": "1580866857106153523"
     }
   ],
   "fis_seen": [
     "6b1ba90eeb09329fb53b5e49",
     "6b1bac9220798fb3f9fec50c",
     "6b1bac9220798fb3f9fec50d",
-    "6b1baf26bd5682eae2bd37c2"
+    "6b1baf26bd5682eae2bd37c2",
+    "6b1bb5b7ebf1ed9254aac065"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
