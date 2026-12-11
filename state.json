@@ -3,11 +3,22 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "ev_seen": [
-    "5c7cb0d00000000000000000",
-    "6b12d1eeae0e34eb376cf9fd"
+    "5c7cb0d00000000000000000"
   ],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797015766,
+      "msg": "1581009032330616854"
+    }
+  ],
+  "fis_seen": [
+    "6b1c22ee4823799f46f1f704",
+    "6b1c2fd2aa55c078e92a04db",
+    "6b1c31b2fc16ae525a1fd171",
+    "6b1c31b2fc16ae525a1fd172",
+    "6b1c31b2fc16ae525a1fd173",
+    "6b1c348277b57fff5af178c7"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b17d9d2cb496f64c0256166",
@@ -16,7 +27,8 @@
     "6b1ae19a57a3a94c0ef19384",
     "6b1bc16e2ac4c84f86d7c312",
     "6b1bef23c80db2c014b93dee",
-    "6b1c1953a82f47830f4d8683"
+    "6b1c1953a82f47830f4d8683",
+    "6b1c2187a4435f0b83fc638e"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -35,10 +47,9 @@
     "6b19976ce3525c274d0f30d9",
     "6b19a0b005454dc8ed072db6",
     "6b19c91e9bfc0d44150c0fd8",
-    "6b1b256bc58feeed5a0e52cf",
     "6b1b2d98b1182669dd0ba2a3",
-    "6b1b399c53bb7da8680ba621",
-    "6b1b724373663b138f0ea141"
+    "6b1b724373663b138f0ea141",
+    "6b1c2ac44af7d135b606f4bb"
   ],
   "nw_seen": [
     "1797033600000seasondailykillenemieswithpoison",
@@ -54,5 +65,5 @@
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
-  "sortie": "6b1ad70f0336d37e9c9d7252"
+  "sortie": "6b1c288ea41ea9d86b93472b"
 }
