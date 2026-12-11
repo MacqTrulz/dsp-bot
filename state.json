@@ -9,10 +9,16 @@
     {
       "exp": 1797028044,
       "msg": "1581050609094762728"
+    },
+    {
+      "exp": 1797031382,
+      "msg": "1581063159291183167"
     }
   ],
   "fis_seen": [
-    "6b1c60936d7f231ef763d231"
+    "6b1c60936d7f231ef763d231",
+    "6b1c6c86c0d15e29cd7fa0fa",
+    "6b1c6c86c0d15e29cd7fa0fb"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -44,7 +50,8 @@
     "6b19c91e9bfc0d44150c0fd8",
     "6b1b2d98b1182669dd0ba2a3",
     "6b1b724373663b138f0ea141",
-    "6b1c2ac44af7d135b606f4bb"
+    "6b1c2ac44af7d135b606f4bb",
+    "6b1c6c8661c2b4a6f50d9ec2"
   ],
   "nw_seen": [
     "1797033600000seasondailykillenemieswithpoison",
