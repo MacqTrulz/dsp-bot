@@ -7,12 +7,14 @@
   ],
   "fis_alerts": [
     {
-      "exp": 1797066412,
-      "msg": "1581210344733548616"
+      "exp": 1797071992,
+      "msg": "1581235542497165364"
     }
   ],
   "fis_seen": [
-    "6b1cf61b1834ae5050b9b4ce"
+    "6b1d0a06297777a282cdb459",
+    "6b1d0b3285b2c3e1c5af02d7",
+    "6b1d0d8abb28ebb23eddcc4b"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -22,7 +24,8 @@
     "6b1c2187a4435f0b83fc638e",
     "6b1c3b4e844b7b9c6e199e85",
     "6b1c9eea971811c812a544a0",
-    "6b1cc5973e195a2d656f38df"
+    "6b1cc5973e195a2d656f38df",
+    "6b1cf34a9eb1d1bf6ceec1d1"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
