@@ -7,17 +7,17 @@
   ],
   "fis_alerts": [
     {
-      "exp": 1797120363,
-      "msg": "1581433085512130601"
-    },
-    {
       "exp": 1797120778,
       "msg": "1581438164231524445"
+    },
+    {
+      "exp": 1797124083,
+      "msg": "1581462010447794250"
     }
   ],
   "fis_seen": [
-    "6b1dc5c34b378dad1a6d9a77",
-    "6b1dc982d3a92f2b313f91fb"
+    "6b1dc982d3a92f2b313f91fb",
+    "6b1dd792edd45ec5d0947805"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -50,7 +50,6 @@
     "6b1c6c8661c2b4a6f50d9ec2"
   ],
   "nw_seen": [
-    "1797120000000seasondailyplayemote",
     "1797206400000seasondailyliquidation",
     "1797206400000seasonweeklyhardcompletenightmaremissions",
     "1797206400000seasonweeklyhardhighground",
@@ -59,7 +58,8 @@
     "1797206400000seasonweeklypermanentkilleximus18",
     "1797206400000seasonweeklyrailjackmissions",
     "1797206400000seasonweeklyuseforma",
-    "1797292800000seasondailycodexscan"
+    "1797292800000seasondailycodexscan",
+    "1797379200000seasondailyartist"
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
