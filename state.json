@@ -1,5 +1,5 @@
 {
-  "archon": "6b15f37e18ecd923fdf1e97f",
+  "archon": "6b1f2dfe7de1d337aaf80f3c",
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [
@@ -7,19 +7,19 @@
   ],
   "fis_alerts": [
     {
-      "exp": 1797206500,
-      "msg": "1581802389235568845"
-    },
-    {
       "exp": 1797208946,
       "msg": "1581814359380729939"
+    },
+    {
+      "exp": 1797210357,
+      "msg": "1581824410900365415"
     }
   ],
   "fis_seen": [
-    "6b1f1ca7d3c2b83cce64c61d",
     "6b1f20a2cf8e56cfe7951bf6",
     "6b1f22fba48d7ec35f5147b7",
-    "6b1f25cb5ee3513e86b1ce3f"
+    "6b1f25cb5ee3513e86b1ce3f",
+    "6b1f30cec8d0aeef9dfb87c6"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -30,7 +30,8 @@
     "6b1ecf13dbbe0a66758143cd",
     "6b1ee556ab6f635523d91851",
     "6b1f06262a584d94e80309be",
-    "6b1f168ea24a4a9a0506e6f1"
+    "6b1f168ea24a4a9a0506e6f1",
+    "6b1f318243eed88dbf12edb5"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -55,16 +56,16 @@
     "6b1c6c8661c2b4a6f50d9ec2"
   ],
   "nw_seen": [
-    "1797206400000seasondailyliquidation",
-    "1797206400000seasonweeklyhardcompletenightmaremissions",
-    "1797206400000seasonweeklyhardhighground",
-    "1797206400000seasonweeklypermanentcompletemissions18",
-    "1797206400000seasonweeklypermanentkillenemies18",
-    "1797206400000seasonweeklypermanentkilleximus18",
-    "1797206400000seasonweeklyrailjackmissions",
-    "1797206400000seasonweeklyuseforma",
     "1797292800000seasondailycodexscan",
-    "1797379200000seasondailyartist"
+    "1797379200000seasondailyartist",
+    "1797465600000seasondailypickupenergy",
+    "1797811200000seasonweeklyhardcompletesteelpathmissions",
+    "1797811200000seasonweeklyhardfastcapture",
+    "1797811200000seasonweeklypermanentcompletemissions19",
+    "1797811200000seasonweeklypermanentkillenemies19",
+    "1797811200000seasonweeklypermanentkilleximus19",
+    "1797811200000seasonweeklyrifleoffense",
+    "1797811200000seasonweeklysimarisscan"
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
