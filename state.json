@@ -6,8 +6,15 @@
     "5c7cb0d00000000000000000",
     "6b1def3ebcb79584b9fe88e0"
   ],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797463670,
+      "msg": "1582899014905495745"
+    }
+  ],
+  "fis_seen": [
+    "6b2305e6fd9eacd4b0f7d35f"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b20f83298c6da5dc5be0b58",
@@ -16,7 +23,8 @@
     "6b211b5b1a86d64e87199e8d",
     "6b215143ec7f3c283a9dc0a5",
     "6b22db0260ac14885ed8aa5d",
-    "6b22e20acdfe54c0ffd394b1"
+    "6b22e20acdfe54c0ffd394b1",
+    "6b23078a38005f72e3eaacde"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -37,11 +45,11 @@
     "6b19c91e9bfc0d44150c0fd8",
     "6b1b724373663b138f0ea141",
     "6b216436e760bb00750c3e53",
-    "6b21ab675698a9af590fcbd2",
-    "6b21dc01332e2b679402843b",
     "6b22b64b1f7abed90e05744b",
     "6b22c8008b82a3cc9b0d2a69",
-    "6b22c835a6a03c23e30145c2"
+    "6b22c835a6a03c23e30145c2",
+    "6b230a3f7f4515e9bd028f2f",
+    "6b231793739c6901570a339c"
   ],
   "nw_seen": [
     "1797465600000seasondailypickupenergy",
