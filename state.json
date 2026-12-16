@@ -8,17 +8,18 @@
   ],
   "fis_alerts": [
     {
-      "exp": 1797379353,
-      "msg": "1582522765318037667"
-    },
-    {
       "exp": 1797382349,
       "msg": "1582540436549926953"
+    },
+    {
+      "exp": 1797384562,
+      "msg": "1582549176376631398"
     }
   ],
   "fis_seen": [
-    "6b21bc235c73e5cc791daa0b",
-    "6b21cd3e18f63cf95801a438"
+    "6b21cd3e18f63cf95801a438",
+    "6b21d356d020d80037cedccf",
+    "6b21d356d020d80037cedcd0"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -58,7 +59,6 @@
     "6b21ab675698a9af590fcbd2"
   ],
   "nw_seen": [
-    "1797379200000seasondailyartist",
     "1797465600000seasondailypickupenergy",
     "1797552000000seasondailymercykill",
     "1797638400000seasondailyplacemarker",
