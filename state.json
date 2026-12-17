@@ -6,15 +6,24 @@
     "5c7cb0d00000000000000000",
     "6b1def3ebcb79584b9fe88e0"
   ],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797535506,
+      "msg": "1583183358660186205"
+    }
+  ],
+  "fis_seen": [
+    "6b240efb475e65163967b30a",
+    "6b241a767c4d80672f5cb0c4",
+    "6b24226eeff38d3695f40a61",
+    "6b24226eeff38d3695f40a62"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b20f83298c6da5dc5be0b58",
     "6b211b5b1a86d64e87199e8c",
     "6b211b5b1a86d64e87199e8d",
     "6b23078a38005f72e3eaacde",
-    "6b231ca3b21c45fc73b682dc",
     "6b231ca3b21c45fc73b682dd",
     "6b23da7b528955179c3cfe74",
     "6b23eae3ebf7d3a00f911563"
@@ -58,5 +67,5 @@
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
-  "sortie": "6b22c00ef6b76bed1911ffa1"
+  "sortie": "6b24118e37f51507b6bf3086"
 }
