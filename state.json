@@ -6,8 +6,16 @@
     "5c7cb0d00000000000000000",
     "6b1def3ebcb79584b9fe88e0"
   ],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797470252,
+      "msg": "1582911566721065042"
+    }
+  ],
+  "fis_seen": [
+    "6b231d1aa39d7760e27861eb",
+    "6b231d5645d688f52a3b72bd"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b20f83298c6da5dc5be0b58",
@@ -17,7 +25,9 @@
     "6b215143ec7f3c283a9dc0a5",
     "6b22db0260ac14885ed8aa5d",
     "6b22e20acdfe54c0ffd394b1",
-    "6b23078a38005f72e3eaacde"
+    "6b23078a38005f72e3eaacde",
+    "6b231ca3b21c45fc73b682dc",
+    "6b231ca3b21c45fc73b682dd"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -45,9 +55,9 @@
     "6b231793739c6901570a339c"
   ],
   "nw_seen": [
-    "1797465600000seasondailypickupenergy",
     "1797552000000seasondailymercykill",
     "1797638400000seasondailyplacemarker",
+    "1797724800000seasondailycollectcredits",
     "1797811200000seasonweeklyhardcompletesteelpathmissions",
     "1797811200000seasonweeklyhardfastcapture",
     "1797811200000seasonweeklypermanentcompletemissions19",
