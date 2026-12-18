@@ -6,8 +6,19 @@
     "5c7cb0d00000000000000000",
     "6b1def3ebcb79584b9fe88e0"
   ],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797601229,
+      "msg": "1583455162457129092"
+    }
+  ],
+  "fis_seen": [
+    "6b251adf970935528afc78a9",
+    "6b251d7291f20be273c4dbb4",
+    "6b251d7291f20be273c4dbb5",
+    "6b251f52db59bea765d89b75",
+    "6b2520f73af47e835ac28d6f"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b20f83298c6da5dc5be0b58",
@@ -18,7 +29,9 @@
     "6b246397298a2a9572c1185a",
     "6b2487ea9098cdde1e98ed21",
     "6b2487ea9098cdde1e98ed22",
-    "6b24b0eea07c0a07a4fbb93c"
+    "6b24b0eea07c0a07a4fbb93c",
+    "6b24fd1a0c7cbfafa5e7adea",
+    "6b2508d36e9529a17ed88335"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
