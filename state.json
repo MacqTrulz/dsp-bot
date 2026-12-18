@@ -6,15 +6,8 @@
     "5c7cb0d00000000000000000",
     "6b1def3ebcb79584b9fe88e0"
   ],
-  "fis_alerts": [
-    {
-      "exp": 1797601229,
-      "msg": "1583455162457129092"
-    }
-  ],
-  "fis_seen": [
-    "6b251f52db59bea765d89b75"
-  ],
+  "fis_alerts": [],
+  "fis_seen": [],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b20f83298c6da5dc5be0b58",
