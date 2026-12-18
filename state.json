@@ -12,13 +12,13 @@
       "msg": "1583253839560314994"
     },
     {
-      "exp": 1797552155,
-      "msg": "1583258856245428306"
+      "exp": 1797556778,
+      "msg": "1583273971720397024"
     }
   ],
   "fis_seen": [
     "6b24653a5160c8aba277f72a",
-    "6b246972bef67d3ea51aa0b3"
+    "6b2476926d7ffb802c0f0243"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -60,7 +60,6 @@
     "6b246631d4ad78029b0416f0"
   ],
   "nw_seen": [
-    "1797552000000seasondailymercykill",
     "1797638400000seasondailyplacemarker",
     "1797724800000seasondailycollectcredits",
     "1797811200000seasondailycompletemission",
