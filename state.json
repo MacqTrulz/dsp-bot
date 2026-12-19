@@ -3,14 +3,23 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797663548,
+      "msg": "1583726997639790633"
+    }
+  ],
+  "fis_seen": [
+    "6b26116e2c0086c1b4d694fd",
+    "6b26116e2c0086c1b4d694fe",
+    "6b26170fcd35d81aeca58d2e",
+    "6b26170fcd35d81aeca58d2f",
+    "6b26170fcd35d81aeca58d30"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b20f83298c6da5dc5be0b58",
     "6b23da7b528955179c3cfe74",
-    "6b24fd1a0c7cbfafa5e7adea",
-    "6b2508d36e9529a17ed88335",
     "6b255c06566f669910ab9aa9",
     "6b2574a26e4836cd2bf7d587",
     "6b2582b202932d70391cef9b",
@@ -22,7 +31,8 @@
     "6b25c57f41fa1dd932fdc4f2",
     "6b25cb5b1fc47430ffe04343",
     "6b25e52356936e998035bf37",
-    "6b25e64fba6120571363c566"
+    "6b25e64fba6120571363c566",
+    "6b260bced28bc7fdfa5caa38"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
