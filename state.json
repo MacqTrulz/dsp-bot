@@ -5,29 +5,40 @@
   "ev_seen": [
     "6b1def3ebcb79584b9fe88e0"
   ],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797640616,
+      "msg": "1583636364295929927"
+    }
+  ],
+  "fis_seen": [
+    "6b25b426b7e55180739f14b2",
+    "6b25b60682ee40c06eca7457",
+    "6b25b822a3db3cac2f2b7bdd",
+    "6b25b822a3db3cac2f2b7bde"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b20f83298c6da5dc5be0b58",
-    "6b231ca3b21c45fc73b682dd",
     "6b23da7b528955179c3cfe74",
     "6b23eae3ebf7d3a00f911563",
-    "6b24b0eea07c0a07a4fbb93c",
     "6b24fd1a0c7cbfafa5e7adea",
     "6b2508d36e9529a17ed88335",
     "6b255c06566f669910ab9aa9",
     "6b2574a26e4836cd2bf7d587",
     "6b2582b202932d70391cef9b",
     "6b259fff2f0b09d5a13aeafb",
-    "6b259fff2f0b09d5a13aeafc"
+    "6b259fff2f0b09d5a13aeafc",
+    "6b25aa8aa6cfe13513ede7eb",
+    "6b25af3ad4d62e69c21ca66d",
+    "6b25b64377f4be957b4a2844",
+    "6b25c57f41fa1dd932fdc4f2"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
     "67ae4e9fca4611344608d246",
     "6824c85b6c30b5a005004018",
     "69eb8206573bbe03e7010425",
-    "6b0f3b5c94064a944d03f475",
     "6b12ecf14cfb20a8b10dd537",
     "6b17155f6637cead0a037ac2",
     "6b197bfa30673fec170879c8",
@@ -48,7 +59,6 @@
     "6b2597d007adfbcf6206d681"
   ],
   "nw_seen": [
-    "1797638400000seasondailyplacemarker",
     "1797724800000seasondailycollectcredits",
     "1797811200000seasondailycompletemission",
     "1797811200000seasonweeklyhardcompletesteelpathmissions",
@@ -57,7 +67,8 @@
     "1797811200000seasonweeklypermanentkillenemies19",
     "1797811200000seasonweeklypermanentkilleximus19",
     "1797811200000seasonweeklyrifleoffense",
-    "1797811200000seasonweeklysimarisscan"
+    "1797811200000seasonweeklysimarisscan",
+    "1797897600000seasondailyaimglide"
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
