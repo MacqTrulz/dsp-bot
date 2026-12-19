@@ -3,12 +3,19 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797709483,
+      "msg": "1583908139638718515"
+    }
+  ],
+  "fis_seen": [
+    "6b26b79b4786d7b8497414c4",
+    "6b26b8135bdb11e27e75e4d6",
+    "6b26c69a004a86b966f5519d"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
-    "6b25aa8aa6cfe13513ede7eb",
-    "6b25af3ad4d62e69c21ca66d",
     "6b25b64377f4be957b4a2844",
     "6b25c57f41fa1dd932fdc4f2",
     "6b25cb5b1fc47430ffe04343",
@@ -59,5 +66,5 @@
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
-  "sortie": "6b25630e601161279c1504a2"
+  "sortie": "6b26b48f02f8a5fed1e4fcb0"
 }
