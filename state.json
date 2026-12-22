@@ -3,8 +3,17 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1797974203,
+      "msg": "1585026802986913857"
+    }
+  ],
+  "fis_seen": [
+    "6b2acb0ae392a55c32b6488d",
+    "6b2ad3b6ca4aa64081f31645",
+    "6b2ad6c2309fd8236d8387e9"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b280e42319516dd4651c9b5",
@@ -37,7 +46,8 @@
     "6b246631d4ad78029b0416f0",
     "6b2597d007adfbcf6206d681",
     "6b29b557e817d5329e065711",
-    "6b29b59cd8350246f007a6b0"
+    "6b29b59cd8350246f007a6b0",
+    "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
     "1797984000000seasondailypickupmods",
