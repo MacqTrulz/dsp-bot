@@ -7,10 +7,16 @@
     {
       "exp": 1797899179,
       "msg": "1584712282393419777"
+    },
+    {
+      "exp": 1797900798,
+      "msg": "1584723531806154913"
     }
   ],
   "fis_seen": [
-    "6b29b36ea1e87ccf86081c04"
+    "6b29b36ea1e87ccf86081c04",
+    "6b29b4224401e83ec58534f4",
+    "6b29b4224401e83ec58534f5"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -46,12 +52,14 @@
     "6b242fd5bdf725a1b408162e",
     "6b2454c2ab9bd46fe3088071",
     "6b246631d4ad78029b0416f0",
-    "6b2597d007adfbcf6206d681"
+    "6b2597d007adfbcf6206d681",
+    "6b29b557e817d5329e065711",
+    "6b29b59cd8350246f007a6b0"
   ],
   "nw_seen": [
-    "1797897600000seasondailyaimglide",
     "1797984000000seasondailypickupmods",
     "1798070400000seasondailyvisitfeatureddojo",
+    "1798156800000seasondailykillenemieswithcorrosive",
     "1798416000000seasonweeklybowoffense",
     "1798416000000seasonweeklyhardcompletesortie",
     "1798416000000seasonweeklyhardkillenemies",
