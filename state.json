@@ -7,10 +7,16 @@
     {
       "exp": 1798010432,
       "msg": "1585176619637547109"
+    },
+    {
+      "exp": 1798015068,
+      "msg": "1585190507024220262"
     }
   ],
   "fis_seen": [
-    "6b2b5ba65b39ad0be2fcac31"
+    "6b2b5ba65b39ad0be2fcac31",
+    "6b2b67d68d6f51d965100798",
+    "6b2b6fce2d0214a0ded2b199"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -19,7 +25,8 @@
     "6b2a004e7dea1cebbdb9c16c",
     "6b2aaa3bb3254e3a9f16cbe5",
     "6b2ae983c7659b43f64c5b8f",
-    "6b2b322abe789bd82ba1264b"
+    "6b2b322abe789bd82ba1264b",
+    "6b2b51cf8dc785e97fc963e0"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
