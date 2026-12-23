@@ -3,11 +3,20 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1798042099,
+      "msg": "1585312474926686288"
+    }
+  ],
+  "fis_seen": [
+    "6b2bdc8e0c712b5b49de8a09",
+    "6b2bdc8e0c712b5b49de8a0a",
+    "6b2bddf6d4d591e86a26a4dd",
+    "6b2bde6ebbc793bf8b65e7fa"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
-    "6b2967f7826049bc6e7cdad3",
     "6b2a004e7dea1cebbdb9c16c",
     "6b2aaa3bb3254e3a9f16cbe5",
     "6b2ae983c7659b43f64c5b8f",
