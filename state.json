@@ -5,10 +5,6 @@
   "ev_seen": [],
   "fis_alerts": [
     {
-      "exp": 1798019992,
-      "msg": "1585221814790135841"
-    },
-    {
       "exp": 1798023557,
       "msg": "1585228243122917417"
     },
@@ -22,7 +18,6 @@
     }
   ],
   "fis_seen": [
-    "6b2b89d28ba473bdcdbee9d8",
     "6b2b945ff1393cd1caceb9ff",
     "6b2b945ff1393cd1caceba00",
     "6b2b945ff1393cd1caceba01",
