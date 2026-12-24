@@ -5,23 +5,17 @@
   "ev_seen": [],
   "fis_alerts": [
     {
-      "exp": 1798063868,
-      "msg": "1585404279349313677"
-    },
-    {
-      "exp": 1798066823,
-      "msg": "1585409361843331176"
+      "exp": 1798073645,
+      "msg": "1585448213412847676"
     }
   ],
   "fis_seen": [
-    "6b2c2cf25cfc078dce80ae5b",
-    "6b2c303a15249470b74327cd",
-    "6b2c3bf21f968c75975097d9"
+    "6b2c5182e43939925696bf3f",
+    "6b2c5c8688ed5812a03946d1"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b2aaa3bb3254e3a9f16cbe5",
-    "6b2b322abe789bd82ba1264b",
     "6b2b51cf8dc785e97fc963e0",
     "6b2b729e99ff520f6d6799b7",
     "6b2b729e99ff520f6d6799b8",
@@ -58,9 +52,9 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798070400000seasondailyvisitfeatureddojo",
     "1798156800000seasondailykillenemieswithcorrosive",
     "1798243200000seasondailykillenemieswithmelee",
+    "1798329600000seasondailykillenemieswithsecondary",
     "1798416000000seasonweeklybowoffense",
     "1798416000000seasonweeklyhardcompletesortie",
     "1798416000000seasonweeklyhardkillenemies",
