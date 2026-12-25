@@ -3,8 +3,18 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1798158594,
+      "msg": "1585810687614132378"
+    }
+  ],
+  "fis_seen": [
+    "6b2d9c72bfbd23ca197688ce",
+    "6b2da19afca63b52f6adb9b7",
+    "6b2da19afca63b52f6adb9b8",
+    "6b2da24e4fa1f06b8caaec2a"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b2b729e99ff520f6d6799b8",
@@ -22,7 +32,8 @@
     "6b2d718f9c9ed112716c63e6",
     "6b2d718f9c9ed112716c63e7",
     "6b2d81f60593fcae7ec1a815",
-    "6b2d9132dd40d5be85e303b1"
+    "6b2d9132dd40d5be85e303b1",
+    "6b2dae7ea24fc81d883a4b71"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -51,9 +62,9 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798156800000seasondailykillenemieswithcorrosive",
     "1798243200000seasondailykillenemieswithmelee",
     "1798329600000seasondailykillenemieswithsecondary",
+    "1798416000000seasondailykillenemieswithviral",
     "1798416000000seasonweeklybowoffense",
     "1798416000000seasonweeklyhardcompletesortie",
     "1798416000000seasonweeklyhardkillenemies",
