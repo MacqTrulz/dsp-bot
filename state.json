@@ -1,20 +1,27 @@
 {
   "archon": "6b28687ea59f2949868cc31b",
-  "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-11T14:00:00.000Z",
+  "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1798227627,
+      "msg": "1586082508133638286"
+    }
+  ],
+  "fis_seen": [
+    "6b2ead7ee6b23be621163e48",
+    "6b2eae32b290e535cc9ad0d1",
+    "6b2eae32b290e535cc9ad0d2"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b2c1c8b9b418ea2b1c4e8c4",
     "6b2caa5735a70016832d1ec5",
     "6b2d20b242caaaa1f674a8e6",
-    "6b2d6e0b4eda3969feed7d2d",
     "6b2d718f9c9ed112716c63e6",
-    "6b2d81f60593fcae7ec1a815",
-    "6b2d9132dd40d5be85e303b1",
-    "6b2dae7ea24fc81d883a4b71"
+    "6b2dae7ea24fc81d883a4b71",
+    "6b2e89a3afa8214fdcdd030b"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -56,5 +63,5 @@
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
-  "sortie": "6b2d4c0ed73fb421cb9ef2f6"
+  "sortie": "6b2e9d8f7a2aa41109d680b0"
 }
