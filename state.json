@@ -3,8 +3,18 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1798259693,
+      "msg": "1586219584640516248"
+    }
+  ],
+  "fis_seen": [
+    "6b2f223642fe475e2a17253a",
+    "6b2f254230fa7d90dd299966",
+    "6b2f284e9d4af636a38dea6a",
+    "6b2f2cc27a67522de9fe4d25"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b2c1c8b9b418ea2b1c4e8c4",
@@ -42,7 +52,6 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798243200000seasondailykillenemieswithmelee",
     "1798329600000seasondailykillenemieswithsecondary",
     "1798416000000seasondailykillenemieswithviral",
     "1798416000000seasonweeklybowoffense",
@@ -51,7 +60,8 @@
     "1798416000000seasonweeklykillthumper",
     "1798416000000seasonweeklypermanentcompletemissions20",
     "1798416000000seasonweeklypermanentkillenemies20",
-    "1798416000000seasonweeklypermanentkilleximus20"
+    "1798416000000seasonweeklypermanentkilleximus20",
+    "1798502400000seasondailydeployspecter"
   ],
   "pano_msg": "1569398041872437281",
   "persona_v": 1,
