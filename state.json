@@ -5,22 +5,23 @@
   "ev_seen": [],
   "fis_alerts": [
     {
-      "exp": 1798329747,
-      "msg": "1586506554050486337"
-    },
-    {
       "exp": 1798331204,
       "msg": "1586514104124702862"
     },
     {
       "exp": 1798333665,
       "msg": "1586525390091059251"
+    },
+    {
+      "exp": 1798335957,
+      "msg": "1586535506379022407"
     }
   ],
   "fis_seen": [
-    "6b303ac35de9198f643195b5",
     "6b304206fc086ea11942083a",
-    "6b304c5729093bbd0c39b86d"
+    "6b304c5729093bbd0c39b86d",
+    "6b30548a0aa182662f896e89",
+    "6b30548a0aa182662f896e8a"
   ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
@@ -63,7 +64,6 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798329600000seasondailykillenemieswithsecondary",
     "1798416000000seasondailykillenemieswithviral",
     "1798416000000seasonweeklybowoffense",
     "1798416000000seasonweeklyhardcompletesortie",
