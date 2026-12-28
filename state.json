@@ -1,13 +1,9 @@
 {
-  "archon": "6b28687ea59f2949868cc31b",
+  "archon": "6b31a2ff6aa5944259183693",
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2027-01-08T14:00:00.000Z",
   "ev_seen": [],
   "fis_alerts": [
-    {
-      "exp": 1798416398,
-      "msg": "1586876481257345108"
-    },
     {
       "exp": 1798418729,
       "msg": "1586879002063142984"
@@ -18,7 +14,6 @@
     }
   ],
   "fis_seen": [
-    "6b3192d25578ccfba28a757f",
     "6b3195de9d89e4c2cd13dc99",
     "6b3199dadeba202d0b20077b"
   ],
@@ -60,14 +55,6 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798416000000seasondailykillenemieswithviral",
-    "1798416000000seasonweeklybowoffense",
-    "1798416000000seasonweeklyhardcompletesortie",
-    "1798416000000seasonweeklyhardkillenemies",
-    "1798416000000seasonweeklykillthumper",
-    "1798416000000seasonweeklypermanentcompletemissions20",
-    "1798416000000seasonweeklypermanentkillenemies20",
-    "1798416000000seasonweeklypermanentkilleximus20",
     "1798502400000seasondailydeployspecter",
     "1798588800000seasondailykillenemieswithfreeze",
     "1798675200000seasondailywholearsenal",
