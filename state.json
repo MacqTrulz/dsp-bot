@@ -3,15 +3,22 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2027-01-08T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1798504526,
+      "msg": "1587260202917302293"
+    }
+  ],
+  "fis_seen": [
+    "6b32e273bfcbebc16f42d6b0",
+    "6b32e93e80c793094557432a"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b2f85967d2ace96f0699666",
     "6b2f85967d2ace96f0699667",
     "6b2f85967d2ace96f0699668",
     "6b2ff99ad65aae8f3c61f938",
-    "6b31e2461117d6ef931b52f2",
     "6b320b4badac3cdd4c11a3d8",
     "6b32206320a9b521290b496b",
     "6b3222baf83afd04aaa04641",
@@ -23,7 +30,8 @@
     "6b32632e2619b6d282185981",
     "6b3283fe5bf4616702d3d448",
     "6b3288afd33c826eccc1a015",
-    "6b32b78f74489b5869eca88e"
+    "6b32b78f74489b5869eca88e",
+    "6b32eea2a793e418ad0f50a6"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -51,7 +59,6 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798502400000seasondailydeployspecter",
     "1798588800000seasondailykillenemieswithfreeze",
     "1798675200000seasondailywholearsenal",
     "1798761600000seasondailykillenemieswithmagnetic",
