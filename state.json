@@ -3,8 +3,19 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2027-01-08T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1798594987,
+      "msg": "1587622630553428061"
+    }
+  ],
+  "fis_seen": [
+    "6b3434a7dfd010fd27474656",
+    "6b343baf58f66474bf9a1282",
+    "6b3446b20f6ba7940b516f67",
+    "6b3446b20f6ba7940b516f68",
+    "6b3446b20f6ba7940b516f69"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b2f85967d2ace96f0699666",
@@ -16,7 +27,8 @@
     "6b33a7cae1c9dcd271b0cad7",
     "6b33c5163d41ca8223b5422f",
     "6b33e4ba6594a1fb0551c89c",
-    "6b34045f549a0496517a35a4"
+    "6b34045f549a0496517a35a4",
+    "6b34427b62cec1abd5990eb7"
   ],
   "news_seen": [
     "62d31b87106360aa5703954d",
@@ -44,9 +56,9 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798588800000seasondailykillenemieswithfreeze",
     "1798675200000seasondailywholearsenal",
     "1798761600000seasondailykillenemieswithmagnetic",
+    "1798848000000seasondailykillenemies",
     "1799020800000seasonweeklycompleteassassination",
     "1799020800000seasonweeklydestroycrewshipartillery",
     "1799020800000seasonweeklyhardfriendsprofittaker",
