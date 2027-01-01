@@ -3,15 +3,21 @@
   "baro_arrived": "5d1e07a0a38e4a4fdd7cefca:2026-12-25T14:00:00.000Z",
   "baro_upcoming": "5d1e07a0a38e4a4fdd7cefca:2027-01-08T14:00:00.000Z",
   "ev_seen": [],
-  "fis_alerts": [],
-  "fis_seen": [],
+  "fis_alerts": [
+    {
+      "exp": 1798763745,
+      "msg": "1588347385166299269"
+    }
+  ],
+  "fis_seen": [
+    "6b36e142129dd8a413871c9e",
+    "6b36e57b01fc4d0c2303787d"
+  ],
   "fissure_msg": "1569398051095716057",
   "inv_seen": [
     "6b33aa22a8dee0ed91975b24",
     "6b34cb967cccccbbf4d2380f",
     "6b351d9e2363a7c53b05185e",
-    "6b35e027091b75fd64317aad",
-    "6b35e027091b75fd64317aae",
     "6b35f53e2f26d41dad85337c",
     "6b3642965a34f63904ccc18f",
     "6b36542bbaa0b6aea7a940ba",
@@ -29,7 +35,6 @@
     "67ae4e9fca4611344608d246",
     "6824c85b6c30b5a005004018",
     "69eb8206573bbe03e7010425",
-    "6b12ecf14cfb20a8b10dd537",
     "6b197bfa30673fec170879c8",
     "6b197eb3d37320856305f2bb",
     "6b19834ae1768211ad0109cb",
@@ -39,7 +44,6 @@
     "6b19c91e9bfc0d44150c0fd8",
     "6b1b724373663b138f0ea141",
     "6b216436e760bb00750c3e53",
-    "6b22b64b1f7abed90e05744b",
     "6b231793739c6901570a339c",
     "6b242fd5bdf725a1b408162e",
     "6b2454c2ab9bd46fe3088071",
@@ -50,9 +54,9 @@
     "6b2ac94493350d3dc90a2d03"
   ],
   "nw_seen": [
-    "1798761600000seasondailykillenemieswithmagnetic",
     "1798848000000seasondailykillenemies",
     "1798934400000seasondailyslidekills",
+    "1799020800000seasondailyswatter",
     "1799020800000seasonweeklycompleteassassination",
     "1799020800000seasonweeklydestroycrewshipartillery",
     "1799020800000seasonweeklyhardfriendsprofittaker",
